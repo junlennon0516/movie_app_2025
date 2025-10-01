@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/movie_app_2025/static/css/main.bb81bd57.css",
+    "main.js": "/movie_app_2025/static/js/main.9a7a8dde.js",
+    "index.html": "/movie_app_2025/index.html",
+    "main.bb81bd57.css.map": "/movie_app_2025/static/css/main.bb81bd57.css.map",
+    "main.9a7a8dde.js.map": "/movie_app_2025/static/js/main.9a7a8dde.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bb81bd57.css",
+    "static/js/main.9a7a8dde.js"
+  ]
+}
